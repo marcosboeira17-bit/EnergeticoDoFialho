@@ -1,0 +1,737 @@
+/* IMPORTAÇÃO DA FONTE */
+
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,700;1,800;1,900&display=swap');
+
+/* PALETA DE CORES */
+
+:root {
+    --amarelo: #FFD60A;
+    --fundo: #0e0e10;
+    --preto: #1a1a1f;
+    --branco: #ffffff;
+    --cinza: #b8b8b8;
+    --borda: #303036;
+}
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--fundo);
+    color: var(--branco);
+    font-family: 'Barlow', sans-serif;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+input,
+button {
+    font-family: inherit;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* CABEÇALHO */
+
+.cabecalho {
+    background-color: var(--fundo);
+    border-bottom: 1px solid var(--borda);
+    padding: 20px 0;
+}
+
+.cabecalho .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: var(--amarelo);
+    font-size: 36px;
+    font-weight: 900;
+    font-style: italic;
+}
+
+/* MENU DE NAVEGAÇÃO */
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.menu a {
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: var(--amarelo);
+}
+
+/* BOTÃO COMPRAR AGORA */
+
+.menu a:last-child {
+    background-color: var(--amarelo);
+    color: var(--fundo);
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-weight: 800;
+}
+
+.menu a:last-child:hover {
+    background-color: var(--branco);
+}
+
+/* SEÇÃO INICIAL */
+
+.inicio {
+    background: var(--fundo);
+    padding-top: 60px;
+}
+
+.inicio-conteudo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.inicio-texto {
+    flex: 1;
+    padding-top: 0;
+}
+
+/* TÍTULO PRINCIPAL */
+
+.inicio h1 {
+    font-size: clamp(42px, 5vw, 85px);
+    font-weight: 900;
+    font-style: italic;
+    line-height: 0.95;
+    color: var(--branco);
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.inicio h1 span {
+    color: var(--amarelo);
+}
+
+/* DESCRIÇÃO */
+
+.inicio-texto > p {
+    max-width: 450px;
+    color: var(--cinza);
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* ÁREA DA IMAGEM DA LATA */
+
+.inicio-imagem {
+    flex: 1;
+    position: relative;
+    min-width: 0;
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CÍRCULO AMARELO ATRÁS DA LATA */
+
+.circulo-amarelo {
+    position: absolute;
+    width: min(350px, 90%);
+    aspect-ratio: 1;
+    background-color: var(--amarelo);
+    border-radius: 50%;
+    box-shadow: 0 0 60px #FFD60A30;
+}
+
+/* IMAGEM DA LATA */
+
+.inicio-imagem img {
+    position: relative;
+    width: 240px;
+    height: auto;
+    object-fit: contain;
+    transform: rotate(8deg);
+    z-index: 1;
+    filter: drop-shadow(10px 15px 15px #00000060);
+}
+
+/* BOTÕES */
+
+.botao {
+    display: inline-block;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 800;
+    transition: 0.3s;
+}
+
+.botao-inicio {
+    border: 2px solid var(--amarelo);
+    color: var(--amarelo);
+}
+
+.botao-inicio:hover {
+    background-color: var(--amarelo);
+    color: var(--fundo);
+    transform: translateY(-3px);
+}
+
+/* NOVO SABOR */
+
+a[href="#novosabor"] {
+    padding: 6px 18px;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* QUERO EXPERIMENTAR */
+
+a[href="#queroesperimentar"] {
+    background-color: var(--amarelo);
+    color: var(--fundo);
+    margin-right: 10px;
+    margin-bottom: 15px;
+}
+
+a[href="#queroesperimentar"]:hover {
+    background-color: var(--branco);
+    border-color: var(--branco);
+}
+
+/* CONHECER O SABOR */
+
+a[href="#conhecerosabor"] {
+    margin-bottom: 15px;
+}
+
+/* TIRA AMARELA */
+
+.tira {
+    background-color: var(--amarelo);
+    color: var(--fundo);
+    width: 100%;
+    margin-left: 0;
+    margin-top: 60px;
+    padding: 22px 15px;
+    text-align: center;
+}
+
+.tira p {
+    font-size: 26px;
+    font-weight: 900;
+    font-style: italic;
+    text-transform: uppercase;
+    word-spacing: 35px;
+}
+
+/* SEÇÃO BENEFÍCIOS */
+
+.meio {
+    background-color: var(--fundo);
+    padding: 80px 0;
+}
+
+.meio .container {
+    text-align: center;
+}
+
+.meio .container > p {
+    color: var(--amarelo);
+    font-size: 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.meio h2 {
+    font-size: 48px;
+    font-weight: 900;
+    font-style: italic;
+    margin-bottom: 45px;
+}
+
+/* CARDS */
+
+.cards {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background-color: var(--preto);
+    border: 1px solid var(--borda);
+    border-radius: 16px;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: var(--amarelo);
+    transform: translateY(-5px);
+    box-shadow: 0 5px 25px #FFD60A15;
+}
+
+.card h4 {
+    color: var(--branco);
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: var(--cinza);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* ÍCONES DOS CARDS */
+
+.meio .card img {
+    display: block;
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+/* SEÇÃO SOBRE O SABOR */
+
+.sobre {
+    background-color: var(--preto);
+    padding: 80px max(5%, calc((100% - 1200px) / 2));
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    column-gap: 60px;
+    row-gap: 20px;
+}
+
+.sobre .container {
+    display: contents;
+}
+
+/* IMAGEM DA BANANA COM FUNDO AMARELO */
+.sobre-imagem {
+    grid-column: 1;
+    grid-row: 1 / span 3;
+    width: 100%;
+    height: 450px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    filter: drop-shadow(0 0 30px #FFD60A25);
+}
+
+.sobre-imagem::before {
+    content: "";
+    position: absolute;
+    width: min(520px, 100%);
+    height: 420px;
+    max-height: 100%;
+    background-color: var(--amarelo);
+    border-radius: 20px;
+}
+
+.sobre-imagem::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("../assets/banana.png") center / min(280px, 85%) no-repeat;
+    filter: drop-shadow(0 0 20px #00000040);
+}
+
+/* SUBTÍTULO O SABOR */
+
+.sobre .container > p {
+    grid-column: 2;
+    grid-row: 1;
+    color: var(--amarelo);
+    font-size: 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    align-self: end;
+}
+
+/* TÍTULO DA SEÇÃO SOBRE */
+
+.sobre h2 {
+    grid-column: 2;
+    grid-row: 2;
+    font-size: 48px;
+    font-weight: 900;
+    font-style: italic;
+    line-height: 1.1;
+}
+
+/* INFORMAÇÕES AO LADO DA BANANA */
+
+.sobre-texto {
+    grid-column: 2;
+    grid-row: 3;
+    display: grid;
+    grid-template-columns: 12px 1fr;
+    align-items: start;
+    align-self: start;
+    gap: 15px;
+}
+
+.sobre-texto p {
+    grid-column: 2;
+    color: var(--cinza);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.sobre-texto > p:first-child {
+    grid-column: 1 / -1;
+    margin-bottom: 15px;
+}
+
+/* BOLINHAS AMARELAS */
+
+.bolinhaamarela {
+    grid-column: 1;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--amarelo);
+    margin-top: 9px;
+}
+
+/* DEPOIMENTOS */
+
+.depoimentos {
+    background-color: var(--fundo);
+    padding: 80px 0;
+}
+
+.depoimentos .container {
+    text-align: center;
+}
+
+.depoimentos .container > p {
+    color: var(--amarelo);
+    font-size: 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.depoimentos h2 {
+    font-size: 48px;
+    font-weight: 900;
+    font-style: italic;
+    text-transform: uppercase;
+    margin-bottom: 45px;
+}
+
+/* CARDS DE DEPOIMENTOS */
+
+.depoimentos .card {
+    min-height: 250px;
+}
+
+.depoimentos .card p {
+    font-style: italic;
+    line-height: 1.8;
+}
+
+.depoimentos .card .autor {
+    color: var(--amarelo);
+    font-weight: 700;
+    font-style: normal;
+    margin-top: 20px;
+}
+
+/* FOOTER AMARELO */
+
+footer {
+    background-color: var(--amarelo);
+    color: var(--fundo);
+    text-align: center;
+    padding: 70px 20px;
+}
+
+footer h2 {
+    font-size: 60px;
+    font-weight: 900;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+footer p {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+/* CAMPO DE E-MAIL */
+
+footer input {
+    width: 350px;
+    max-width: 100%;
+    padding: 16px 20px;
+    background-color: var(--branco);
+    color: var(--fundo);
+    border: 2px solid transparent;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+footer input:focus {
+    border-color: var(--fundo);
+}
+
+footer input::placeholder {
+    color: #777777;
+}
+
+/* BOTÃO QUERO RECEBER */
+
+footer button {
+    background-color: var(--fundo);
+    color: var(--amarelo);
+    border: none;
+    border-radius: 8px;
+    padding: 18px 25px;
+    margin-left: 10px;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+footer button:hover {
+    background-color: var(--preto);
+    transform: translateY(-3px);
+}
+
+/* RESPONSIVIDADE PARA TABLETS */
+
+@media (max-width: 900px) {
+
+    .menu {
+        gap: 15px;
+    }
+
+    .cards {
+        gap: 15px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .card h4 {
+        font-size: 20px;
+    }
+
+    .sobre {
+        column-gap: 30px;
+    }
+
+    .sobre h2 {
+        font-size: 38px;
+    }
+
+    .sobre-imagem {
+        height: 350px;
+    }
+
+}
+
+/* RESPONSIVIDADE PARA CELULARES */
+
+@media (max-width: 768px) {
+
+    /* CABEÇALHO */
+
+    .cabecalho .container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+    /* INÍCIO */
+
+    .inicio {
+        padding-top: 40px;
+        text-align: center;
+    }
+
+    .inicio h1 {
+        font-size: clamp(38px, 9vw, 55px);
+    }
+
+    .inicio-texto > p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .inicio-conteudo {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .inicio-imagem {
+        flex: none;
+        width: 100%;
+        height: 350px;
+    }
+
+    .circulo-amarelo {
+        width: min(250px, 85%);
+    }
+
+    .inicio-imagem img {
+        width: 170px;
+    }
+
+    /* BOTÕES */
+
+    .botao {
+        font-size: 14px;
+        padding: 12px 20px;
+    }
+
+    /* TIRA AMARELA */
+
+    .tira {
+        margin-top: 30px;
+    }
+
+    .tira p {
+        font-size: 18px;
+        word-spacing: 8px;
+    }
+
+    /* CARDS */
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: 25px;
+    }
+
+    .meio,
+    .depoimentos {
+        padding: 50px 0;
+    }
+
+    .meio h2,
+    .depoimentos h2 {
+        font-size: 35px;
+    }
+
+    /* SEÇÃO SOBRE */
+
+    .sobre {
+        grid-template-columns: 1fr;
+        padding: 40px 5%;
+        gap: 20px;
+    }
+
+    .sobre-imagem {
+        grid-column: 1;
+        grid-row: 1;
+        height: 280px;
+    }
+
+    .sobre .container > p {
+        grid-column: 1;
+        grid-row: 2;
+        text-align: center;
+    }
+
+    .sobre h2 {
+        grid-column: 1;
+        grid-row: 3;
+        font-size: 35px;
+        text-align: center;
+    }
+
+    .sobre-texto {
+        grid-column: 1;
+        grid-row: 4;
+    }
+
+    /* FOOTER */
+
+    footer {
+        padding: 50px 20px;
+    }
+
+    footer h2 {
+        font-size: 40px;
+    }
+
+    footer p {
+        font-size: 16px;
+    }
+
+    footer input {
+        width: 100%;
+    }
+
+    footer button {
+        width: 100%;
+        margin-left: 0;
+        margin-top: 15px;
+    }
+
+}
